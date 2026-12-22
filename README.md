@@ -1,18 +1,8 @@
-# Notely — نسخة الويب
+This project involves the design and development of a simple note-taking application, built using three core web development technologies: HTML, CSS, and JavaScript.
 
-هذه نسخة ويب مستقلة من واجهة Notely باستخدام HTML وCSS وJavaScript فقط.
-تم استبعاد ملفات Android وGradle وCapacitor وملفات البناء.
+I have reached an advanced stage in the application's design, having implemented button interactivity, color styling, and a user interface optimized for simplicity and ease of use.
 
-## التشغيل
-1. فك ضغط الملف.
-2. افتح `index.html` في المتصفح.
-3. اضغط START للدخول إلى التطبيق.
+The application is currently at version **1.0.0**—the initial release—with the potential for future enhancements and the addition of new features.
 
-## الوظائف
-- إنشاء الملاحظات وحفظها محلياً في المتصفح.
-- البحث في الملاحظات.
-- نقل الملاحظات إلى سلة المهملات واستعادتها أو حذفها نهائياً.
-- الوضع الداكن.
-- اللغات: الإنجليزية والعربية والفرنسية.
+Furthermore, I incorporated lightweight, straightforward algorithms tailored to the nature of the application and how users interact with it, ensuring both ease of use and rapid responsiveness.
 
-الملاحظات محفوظة باستخدام `localStorage` في نفس المتصفح والجهاز.
