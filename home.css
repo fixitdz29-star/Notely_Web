@@ -1,0 +1,531 @@
+
+/* ==============================
+   HOME PAGE
+============================== */
+
+body {
+    background: #f7faf8;
+}
+
+.home-container {
+    width: 100%;
+    max-width: 650px;
+    min-height: 100vh;
+    margin: auto;
+    background: #fff;
+    padding: 25px 24px 110px;
+    position: relative;
+}
+
+/* Header */
+
+.home-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand-small {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-small h2 {
+    color: #174d32;
+    font-size: 23px;
+}
+
+.brand-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    background: #20b86a;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.icon-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 12px;
+    background: #f0f8f2;
+    color: #159957;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+/* Welcome */
+
+.welcome-text {
+    margin-top: 45px;
+}
+
+.greeting {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #20b86a;
+}
+
+.welcome-text h1 {
+    margin-top: 9px;
+    font-size: 34px;
+    color: #174d32;
+}
+
+.welcome-text h1 span {
+    color: #20b86a;
+}
+
+.subtitle {
+    color: #89948d;
+    margin-top: 9px;
+    font-size: 14px;
+}
+
+/* Search */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 14px;
+    background: #f3f8f4;
+    color: #20b86a;
+}
+
+.search-box span {
+    font-size: 24px;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+}
+
+/* Notes */
+
+.notes-section {
+    margin-top: 35px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.section-heading h3 {
+    color: #174d32;
+    font-size: 19px;
+}
+
+.section-heading span {
+    color: #89948d;
+    font-size: 12px;
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.note-card {
+    min-height: 145px;
+    padding: 17px;
+    border-radius: 15px;
+    background: #f0f8f2;
+    border: 1px solid #e7f1e9;
+    animation: appear .4s ease both;
+}
+
+.note-card h4 {
+    color: #174d32;
+    font-size: 15px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.note-card p {
+    color: #77847b;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.note-card small {
+    display: block;
+    margin-top: 14px;
+    color: #20a761;
+    font-size: 10px;
+}
+
+.empty-message {
+    text-align: center;
+    color: #89948d;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+/* Add Note Button */
+
+.add-note-btn {
+    position: fixed;
+    bottom: 90px;
+    right: max(calc((100vw - 650px) / 2 + 25px), 25px);
+    width: 58px;
+    height: 58px;
+    border: none;
+    border-radius: 19px;
+    background: #20b86a;
+    color: white;
+    font-size: 32px;
+    box-shadow: 0 7px 20px #20b86a45;
+    cursor: pointer;
+    transition: .3s;
+    z-index: 5;
+}
+
+.add-note-btn:hover {
+    transform: scale(1.08);
+}
+
+/* Bottom Navigation */
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    border-top: 1px solid #edf2ee;
+    display: flex;
+    justify-content: space-around;
+    padding: 13px 10px;
+    z-index: 4;
+}
+
+.nav-item {
+    border: none;
+    background: transparent;
+    color: #9ba79e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+.nav-item span {
+    font-size: 11px;
+}
+
+.nav-item.active {
+    color: #20b86a;
+}
+
+/* Note Modal */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: #102c2270;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 10;
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+.note-modal {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    position: relative;
+    animation: appear .3s ease;
+}
+
+.note-modal h2 {
+    color: #174d32;
+}
+
+.note-modal p {
+    color: #89948d;
+    font-size: 13px;
+    margin: 8px 0 20px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    border: none;
+    background: none;
+    color: #89948d;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.note-modal input,
+.note-modal textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 13px;
+    border: 1px solid #e1ebe3;
+    border-radius: 11px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.note-modal textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.note-modal input:focus,
+.note-modal textarea:focus {
+    border-color: #20b86a;
+}
+
+.save-note-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 11px;
+    background: #20b86a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.delete-note-btn {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* ==============================
+   DARK MODE - BLACK & GRAY
+============================== */
+
+body.dark {
+    background: #000000;
+}
+
+body.dark .home-container {
+    background: #121212;
+    color: #ffffff;
+}
+
+/* Header */
+
+body.dark .brand-small h2 {
+    color: #ffffff;
+}
+
+body.dark .brand-icon {
+    background: #333333;
+    color: #ffffff;
+}
+
+body.dark .icon-btn {
+    background: #2b2b2b;
+    color: #ffffff;
+}
+
+/* Welcome */
+
+body.dark .greeting,
+body.dark .welcome-text h1 span {
+    color: #aaaaaa;
+}
+
+body.dark .welcome-text h1 {
+    color: #ffffff;
+}
+
+body.dark .subtitle {
+    color: #999999;
+}
+
+/* Search */
+
+body.dark .search-box {
+    background: #252525;
+    color: #cccccc;
+}
+
+body.dark .search-box input {
+    color: #ffffff;
+}
+
+body.dark .search-box input::placeholder {
+    color: #999999;
+}
+
+/* Notes */
+
+body.dark .section-heading h3 {
+    color: #ffffff;
+}
+
+body.dark .section-heading span {
+    color: #999999;
+}
+
+body.dark .note-card {
+    background: #1e1e1e;
+    border-color: #333333;
+}
+
+body.dark .note-card h4 {
+    color: #ffffff;
+}
+
+body.dark .note-card p {
+    color: #aaaaaa;
+}
+
+body.dark .note-card small {
+    color: #bbbbbb;
+}
+
+body.dark .empty-message {
+    color: #999999;
+}
+
+/* Add Note Button */
+
+body.dark .add-note-btn {
+    background: #2b2b2b;
+    color: #ffffff;
+    border: 1px solid #444444;
+    box-shadow: 0 7px 20px #00000050;
+}
+
+body.dark .add-note-btn:hover {
+    background: #3a3a3a;
+}
+
+/* Delete Button */
+
+body.dark .delete-note-btn {
+    color: #cccccc;
+}
+
+/* Bottom Navigation */
+
+body.dark .bottom-nav {
+    background: #121212;
+    border-color: #333333;
+}
+
+body.dark .nav-item {
+    color: #888888;
+}
+
+body.dark .nav-item.active {
+    color: #ffffff;
+}
+
+/* Note Modal */
+
+body.dark .modal-overlay {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+body.dark .note-modal {
+    background: #1e1e1e;
+    color: #ffffff;
+    border: 1px solid #333333;
+}
+
+body.dark .note-modal h2 {
+    color: #ffffff;
+}
+
+body.dark .note-modal p {
+    color: #aaaaaa;
+}
+
+body.dark .note-modal input,
+body.dark .note-modal textarea {
+    background: #2b2b2b;
+    color: #ffffff;
+    border: 1px solid #444444;
+}
+
+body.dark .note-modal input::placeholder,
+body.dark .note-modal textarea::placeholder {
+    color: #999999;
+}
+
+body.dark .note-modal input:focus,
+body.dark .note-modal textarea:focus {
+    border-color: #777777;
+    outline: none;
+}
+
+body.dark .close-modal {
+    background: #333333;
+    color: #ffffff;
+}
+
+body.dark .save-note-btn {
+    background: #444444;
+    color: #ffffff;
+}
+
+body.dark .save-note-btn:hover {
+    background: #555555;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 400px) {
+    .home-container {
+        padding-left: 17px;
+        padding-right: 17px;
+    }
+
+    .notes-grid {
+        gap: 10px;
+    }
+
+    .note-card {
+        padding: 13px;
+    }
+}
+
+

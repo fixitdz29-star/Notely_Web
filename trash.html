@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Notely - Trash</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="trash.css">
+</head>
+<body>
+<main class="trash-page">
+
+    <header class="trash-header">
+        <button onclick="history.back()" class="back-btn">←</button>
+        <h2 data-i18n="trash">Trash</h2>
+        <button id="emptyTrashBtn" class="empty-btn" data-i18n="empty">Empty</button>
+    </header>
+
+    <div class="trash-intro">
+        <div class="trash-icon">🗑️</div>
+        <h1 data-i18n="recentlyDeleted">Recently Deleted</h1>
+        <p data-i18n="trashIntro">Deleted notes stay here until you remove them permanently.</p>
+    </div>
+
+    <div id="trashList" class="trash-list"></div>
+
+    <p id="trashEmpty" class="trash-empty">
+        <span data-i18n="trashEmpty">Your trash is empty.</span>
+    </p>
+
+ 
+
+</main>
+<script src="app.js"></script>
+<script src="trash.js"></script>
+</body>
+</html>

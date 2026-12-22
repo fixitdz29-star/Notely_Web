@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notely</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="welcome">
+
+        <div class="top-decoration"></div>
+
+        <div class="logo">
+            <svg viewBox="0 0 120 120" fill="none">
+                <rect x="20" y="15" width="70" height="90"
+                      rx="12" stroke="#159957" stroke-width="7"/>
+                <path d="M37 43H74 M37 60H74 M37 77H65"
+                      stroke="#159957" stroke-width="6"
+                      stroke-linecap="round"/>
+                <path d="M66 90C72 59 99 55 108 59
+                         C106 84 91 105 66 105Z"
+                      fill="#20B86A"/>
+                <path d="M72 99L98 66"
+                      stroke="white" stroke-width="2.5"
+                      stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <div class="brand">
+            <h1>Note<span>ly</span></h1>
+            <p data-i18n="tagline">Write. Save. Organize.</p>
+        </div>
+
+        <button id="startBtn" data-i18n-aria="start">
+            <span data-i18n="start">START</span> <span>→</span>
+        </button>
+
+        <div class="dots">
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="bottom-decoration"></div>
+
+    </main>
+
+    <script src="app.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

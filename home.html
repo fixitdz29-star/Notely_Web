@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notely - Home</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <main class="home-container">
+
+        <header class="home-header">
+          
+<div class="brand-small">
+
+    <span class="brand-icon">
+        N<span class="brand-dot">o</span>
+    </span>
+
+    <h2>Notely</h2>
+
+</div>
+
+
+          
+<div class="header-actions">
+
+    <button class="icon-btn"
+            id="trashBtn"
+            type="button"
+            aria-label="Trash"
+            data-i18n-aria="trash">
+        <span class="action-icon">▤</span>
+    </button>
+
+    <button class="icon-btn"
+            id="settingsBtn"
+            type="button"
+            aria-label="Settings"
+            data-i18n-aria="settings">
+        <span class="action-icon">⚙</span>
+    </button>
+
+</div>
+
+        </header>
+
+        <section class="welcome-text">
+            <p class="greeting" data-i18n="greeting">YOUR PERSONAL SPACE</p>
+            <h1><span data-i18n="myNotes">My Notes</span><span>.</span></h1>
+            <p class="subtitle" data-i18n="subtitle">Keep your thoughts organized.</p>
+        </section>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search your notes..." data-i18n-placeholder="search"
+            >
+        </div>
+
+        <section class="notes-section">
+            <div class="section-heading">
+                <h3 data-i18n="recent">Recent Notes</h3>
+                <span id="notesCount">0 Notes</span>
+            </div>
+
+            <div class="notes-grid" id="notesGrid">
+                <!-- Notes appear here -->
+            </div>
+
+            <p class="empty-message" id="emptyMessage">
+                No notes yet. Start writing your ideas!
+            </p>
+        </section>
+
+        <button class="add-note-btn" id="addNoteBtn"
+                aria-label="Add new note">+</button>
+
+       <nav class="bottom-nav">
+
+    <button class="nav-item active" type="button">
+        <span class="nav-icon">⌂</span>
+        <span data-i18n="home">Home</span>
+    </button>
+
+    <button class="nav-item" id="navTrash" type="button">
+        <span class="nav-icon">▤</span>
+        <span data-i18n="trash">Trash</span>
+    </button>
+
+    <button class="nav-item" id="navSettings" type="button">
+        <span class="nav-icon">⚙</span>
+        <span data-i18n="settings">Settings</span>
+    </button>
+
+</nav>
+
+    </main>
+
+    <!-- Quick add note -->
+    <div class="modal-overlay" id="noteModal">
+        <div class="note-modal">
+            <button class="close-modal" id="closeModal">×</button>
+
+            <h2 data-i18n="newNote">New Note</h2>
+            <p data-i18n="createIdea">Create your first idea.</p>
+
+            <input type="text" id="noteTitle"
+                   placeholder="Note title" data-i18n-placeholder="noteTitle">
+
+            <textarea id="noteContent"
+                      placeholder="Write something..." data-i18n-placeholder="noteContent"></textarea>
+
+            <button class="save-note-btn" id="saveNoteBtn" data-i18n="saveNote">
+                Save Note
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

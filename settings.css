@@ -1,0 +1,241 @@
+
+/* ==============================
+   SETTINGS PAGE
+============================== */
+
+body {
+    background: #f7faf8;
+}
+
+.settings-page {
+    max-width: 600px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 25px 22px 50px;
+    background: white;
+    color: #174d32;
+}
+
+/* Page Header */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.page-header h2 {
+    font-size: 22px;
+}
+
+.back-btn {
+    background: #f0f8f2;
+    border: none;
+    color: #159957;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* Settings Sections */
+
+.settings-section {
+    margin-bottom: 30px;
+}
+
+.settings-section h3 {
+    font-size: 14px;
+    color: #20b86a;
+    margin-bottom: 14px;
+}
+
+/* Setting Cards & Links */
+
+.setting-card,
+.setting-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 17px;
+    border: 1px solid #edf3ee;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    background: #f8fbf8;
+    text-decoration: none;
+    color: inherit;
+}
+
+.setting-card strong,
+.setting-link strong {
+    font-size: 14px;
+}
+
+.setting-card p,
+.setting-link p {
+    color: #89948d;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.setting-link > span:first-child {
+    font-size: 21px;
+}
+
+.setting-link > div {
+    flex: 1;
+}
+
+.version {
+    color: #89948d;
+    font-size: 12px;
+}
+
+/* Select */
+
+.setting-card select {
+    border: 1px solid #dce9df;
+    border-radius: 9px;
+    padding: 9px;
+    background: white;
+    color: #174d32;
+    max-width: 125px;
+}
+
+/* Toggle Switch */
+
+.switch {
+    position: relative;
+    width: 48px;
+    height: 26px;
+    flex-shrink: 0;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #d8e4da;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 3px;
+    top: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: .3s;
+}
+
+.switch input:checked + .slider {
+    background: #20b86a;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(22px);
+}
+
+/* Footer */
+
+.settings-footer {
+    text-align: center;
+    color: #9ba79e;
+    font-size: 12px;
+    margin-top: 50px;
+}
+
+/* ==============================
+   DARK MODE - BLACK & GRAY
+============================== */
+
+body.dark {
+    background: #000000;
+    color: #ffffff;
+}
+
+body.dark .settings-page {
+    background: #121212;
+    color: #ffffff;
+}
+
+/* Header */
+
+body.dark .page-header h2 {
+    color: #ffffff;
+}
+
+body.dark .back-btn {
+    background: #2b2b2b;
+    color: #ffffff;
+}
+
+/* Sections */
+
+body.dark .settings-section h3 {
+    color: #aaaaaa;
+}
+
+/* Cards & Links */
+
+body.dark .setting-card,
+body.dark .setting-link {
+    background: #1e1e1e;
+    border-color: #333333;
+    color: #ffffff;
+}
+
+body.dark .setting-card strong,
+body.dark .setting-link strong {
+    color: #ffffff;
+}
+
+body.dark .setting-card p,
+body.dark .setting-link p {
+    color: #aaaaaa;
+}
+
+/* Version */
+
+body.dark .version {
+    color: #999999;
+}
+
+/* Select */
+
+body.dark .setting-card select {
+    background: #2b2b2b;
+    border-color: #444444;
+    color: #ffffff;
+}
+
+/* Toggle Switch */
+
+body.dark .slider {
+    background: #444444;
+}
+
+body.dark .switch input:checked + .slider {
+    background: #777777;
+}
+
+body.dark .slider::before {
+    background: #ffffff;
+}
+
+/* Footer */
+
+body.dark .settings-footer {
+    color: #888888;
+}

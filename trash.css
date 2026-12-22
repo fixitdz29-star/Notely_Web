@@ -1,0 +1,204 @@
+
+/* ==============================
+   TRASH PAGE
+============================== */
+
+body {
+    background: #f7faf8;
+}
+
+.trash-page {
+    max-width: 650px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 25px 22px;
+    background: white;
+    color: #174d32;
+}
+
+/* Header */
+
+.trash-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.back-btn {
+    border: none;
+    background: #f0f8f2;
+    color: #159957;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.empty-btn {
+    border: none;
+    background: #fff0f0;
+    color: #dc5555;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Trash Intro */
+
+.trash-intro {
+    text-align: center;
+    margin: 55px 0 35px;
+}
+
+.trash-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.trash-intro h1 {
+    font-size: 25px;
+}
+
+.trash-intro p {
+    margin: 10px auto;
+    max-width: 290px;
+    color: #89948d;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Trash Cards */
+
+.trash-card {
+    background: #f6faf7;
+    border: 1px solid #e7f0e9;
+    padding: 17px;
+    border-radius: 14px;
+    margin-bottom: 13px;
+}
+
+.trash-card h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.trash-card p {
+    color: #89948d;
+    font-size: 13px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* Trash Actions */
+
+.trash-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.trash-actions button {
+    border: none;
+    padding: 10px 13px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.restore-btn {
+    background: #dff5e6;
+    color: #159957;
+}
+
+.delete-btn {
+    background: #ffeded;
+    color: #d64e4e;
+}
+
+/* Empty Trash */
+
+.trash-empty {
+    text-align: center;
+    color: #89948d;
+    margin-top: 50px;
+}
+
+/* ==============================
+   DARK MODE - BLACK & GRAY
+============================== */
+
+body.dark {
+    background: #000000;
+    color: #ffffff;
+}
+
+body.dark .trash-page {
+    background: #121212;
+    color: #ffffff;
+}
+
+/* Header */
+
+body.dark .back-btn {
+    background: #2b2b2b;
+    color: #ffffff;
+}
+
+body.dark .empty-btn {
+    background: #3a2020;
+    color: #ffaaaa;
+}
+
+/* Trash Intro */
+
+body.dark .trash-intro h1 {
+    color: #ffffff;
+}
+
+body.dark .trash-intro p {
+    color: #aaaaaa;
+}
+
+body.dark .trash-icon {
+    color: #cccccc;
+}
+
+/* Trash Cards */
+
+body.dark .trash-card {
+    background: #1e1e1e;
+    border-color: #333333;
+}
+
+body.dark .trash-card h3 {
+    color: #ffffff;
+}
+
+body.dark .trash-card p {
+    color: #aaaaaa;
+}
+
+/* Trash Actions */
+
+body.dark .restore-btn {
+    background: #294a35;
+    color: #8ce0aa;
+}
+
+body.dark .delete-btn {
+    background: #3a2020;
+    color: #ffaaaa;
+}
+
+/* Empty Trash */
+
+body.dark .trash-empty {
+    color: #aaaaaa;
+}
+
+/* RTL Support */
+
+[dir="rtl"] .trash-actions {
+    flex-wrap: wrap;
+}
+
